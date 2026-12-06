@@ -1,0 +1,3 @@
+tests/_build/
+*.o
+*.exe
